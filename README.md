@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou [Renato Moreira],
+# 👋 Olá, eu sou Renato Moreira,
 Estudante de Ciências contabeis.
 ✨ +4 anos Garantindo Qualidade de Software.
 
