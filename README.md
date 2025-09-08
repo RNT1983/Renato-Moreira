@@ -46,3 +46,5 @@ Sobre mim 🚀
 
 
 ✨ *“Paixão por aprimorar processos, automatizar rotinas e garantir entregas de qualidade.”* 
+
+Quer conhecer meu perfil profissional: https://www.linkedin.com/posts/renato-dos-santos-moreira-b2435a1a0_github-rnt1983renato-moreira-activity-7370816689703297024-LVoO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC8JwswBxpK60xahPeAFI1GuLqpq-g0K3Eg
